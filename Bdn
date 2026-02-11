@@ -8,9 +8,9 @@
 
 ob_start();
 
-$token = "753297556:AAEd_MeO9TS8cDB1vpivXh7ufk2cCxsFnXU"; // توكن بوتك
+$token = "8583235324:AAFIENIhyL3qL76Tzf3yMsvV8AKnIO3fQEQ"; // توكن بوتك
 
-define('API_KEY',$token);
+define('API_KEY',$token);8583235324:AAFIENIhyL3qL76Tzf3yMsvV8AKnIO3fQEQ
 
 function bot($method,$datas=[]){$BOT_SYRIA = http_build_query($datas);
 
