@@ -1,14 +1,14 @@
 <?php 
 
-// قناتي » @F_Fdbot //
+// قناتي » @sasssasv //
 
-// معرفي » @vfxfv //
+// معرفي » @bessxb //
 
 //====================//
 
 ob_start();
 
-$token = "753297556:AAEd_MeO9TS8cDB1vpivXh7ufk2cCxsFnXU"; // توكن بوتك
+$token = "8206297478:AAFcC1sOfwkJ02V-7YEcjeEat4xbgEUBvYM"; // توكن بوتك
 
 define('API_KEY',$token);
 
